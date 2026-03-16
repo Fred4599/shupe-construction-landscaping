@@ -2,12 +2,40 @@
 
 import { useState, type FormEvent } from "react";
 
+const GHL_WEBHOOK_URL = process.env.NEXT_PUBLIC_GHL_WEBHOOK_URL ?? "";
+
 export default function ContactPage() {
   const [submitted, setSubmitted] = useState(false);
+  const [submitting, setSubmitting] = useState(false);
+  const [error, setError] = useState(false);
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitted(true);
+    setSubmitting(true);
+    setError(false);
+
+    const form = e.currentTarget;
+    const data = {
+      name: (form.elements.namedItem("name") as HTMLInputElement).value,
+      phone: (form.elements.namedItem("phone") as HTMLInputElement).value,
+      email: (form.elements.namedItem("email") as HTMLInputElement).value,
+      message: (form.elements.namedItem("message") as HTMLTextAreaElement).value,
+    };
+
+    try {
+      const res = await fetch(GHL_WEBHOOK_URL, {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(data),
+      });
+
+      if (!res.ok) throw new Error("Webhook request failed");
+      setSubmitted(true);
+    } catch {
+      setError(true);
+    } finally {
+      setSubmitting(false);
+    }
   }
 
   return (
@@ -84,7 +112,7 @@ export default function ContactPage() {
               <div
                 className="absolute inset-0 grayscale opacity-50"
                 style={{
-                  backgroundImage: `url("https://lh3.googleusercontent.com/aida-public/AB6AXuAgpMZyC2CUtfHWIFnYFNyw_VtPkEF4yr75TwC7f4_WfB87SO9yb46lRMJUpvFVHqhlszU1kBEXRfgodqSNIXJ4aaG_Wt4nJdG9Zu9cGl35Oja4LfeUZX0xDqemOh8HE1UF-kY9EhxH3v4XKjNqb_L0WJq8Gjfkr1I4EvrB9k5p8Az8Symbkes7it2fJIX8-9OfscH9MJctLAb6vfo8tdKF_bVhp22m61Gx0_AqHr_zL4tSX959xipbt9Wa1CAoqBS1M9eRohfBUhs")`,
+                  backgroundImage: `url("/images/landscape-design.jpg")`,
                   backgroundSize: "cover",
                   backgroundPosition: "center",
                 }}
@@ -134,6 +162,7 @@ export default function ContactPage() {
                         Name
                       </label>
                       <input
+                        name="name"
                         className="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary h-12 px-4 transition-all"
                         placeholder="John Doe"
                         type="text"
@@ -145,6 +174,7 @@ export default function ContactPage() {
                         Phone
                       </label>
                       <input
+                        name="phone"
                         className="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary h-12 px-4 transition-all"
                         placeholder="(208) 555-0123"
                         type="tel"
@@ -157,6 +187,7 @@ export default function ContactPage() {
                       Email Address
                     </label>
                     <input
+                      name="email"
                       className="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary h-12 px-4 transition-all"
                       placeholder="john@example.com"
                       type="email"
@@ -168,17 +199,26 @@ export default function ContactPage() {
                       Project Details
                     </label>
                     <textarea
+                      name="message"
                       className="w-full rounded-lg border-slate-200 focus:border-primary focus:ring-primary p-4 transition-all"
                       placeholder="Briefly describe what you're looking for (e.g., custom deck, lawn care, landscape design)..."
                       rows={4}
                       required
                     />
                   </div>
+
+                  {error && (
+                    <p className="text-red-600 text-sm font-medium text-center">
+                      Something went wrong. Please try again or call us directly.
+                    </p>
+                  )}
+
                   <button
-                    className="w-full rounded-lg h-14 bg-primary text-white text-lg font-bold hover:bg-primary-hover transition-all shadow-lg hover:shadow-xl mt-4"
+                    className="w-full rounded-lg h-14 bg-primary text-white text-lg font-bold hover:bg-primary-hover transition-all shadow-lg hover:shadow-xl mt-4 disabled:opacity-60 disabled:cursor-not-allowed"
                     type="submit"
+                    disabled={submitting}
                   >
-                    Submit Inquiry
+                    {submitting ? "Sending..." : "Submit Inquiry"}
                   </button>
                 </form>
               )}

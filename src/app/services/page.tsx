@@ -90,7 +90,7 @@ export default function ServicesPage() {
         <div
           className="absolute inset-4 rounded-2xl overflow-hidden bg-cover bg-center"
           style={{
-            backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_tgncKysDMIj-XraIKjcx3byC7r2Uki-Qnc1pGxdnoLARW1_YIjH2oo5LeHqKzM9QOzt9rTkN6dvfPh2TJk8i247Osgdv8qvegqWntrvTXvttTmyWdkDIJL8w5ECCCUcU6NP0v5pwtQAN3Ap_2vc1JvdVtIl4i4E_3WdqieSD59V-KgjieYZhgz6qstxw28mMx0LotVr9kV57O7JZKOjV0s7dBoG2XHpipowqXRO252-hlxxWAF_aMPcra6d6naNcjpetRHH7G4k")`,
+            backgroundImage: `linear-gradient(rgba(0,0,0,0.3), rgba(0,0,0,0.5)), url("/images/hero.jpg")`,
           }}
         />
         <div className="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center gap-6">

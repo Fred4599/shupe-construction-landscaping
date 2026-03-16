@@ -19,9 +19,12 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-100 px-6 py-4">
       <div className="max-w-7xl mx-auto flex items-center justify-between">
         <Link href="/" className="flex items-center gap-3">
-          <span className="material-symbols-outlined text-primary text-3xl">
-            park
-          </span>
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/logo.jpg"
+            alt="Shupe Construction & Landscaping"
+            className="h-10 w-auto"
+          />
           <span className="font-display text-xl font-bold tracking-tight text-primary">
             Shupe Construction &amp; Landscaping
           </span>

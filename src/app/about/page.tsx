@@ -40,7 +40,7 @@ export default function AboutPage() {
         <div
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: `linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuBX1ir-ySmYXPsGSJwfLdAu8SlHzrcn3ENntdUuu_9_jMrZag30Mh6-pwjgejUTtuHieNpfIEqw53mPxOwA9-LBt1XP9y9og9mL6a8fiBn3shTGK1ksF01s-9nXxnzkQDfNvz3TlMcNQX8AHGEsH5TU-GkJ96zR6lvXgrUnijBt0RZIATg_KTihRmlk30uDqfjVErkcsfQmATtccB-DzayE6MApAM5yl2_77nXWScZnopKrFE7Y7J6EDGSScGTotXa6GNGMJkhCgbc")`,
+            backgroundImage: `linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("/images/landscape-design.jpg")`,
           }}
         />
         <div className="relative z-10 text-center px-6">
@@ -58,7 +58,7 @@ export default function AboutPage() {
             <img
               alt="Dean & Samantha Shupe"
               className="absolute inset-0 w-full h-full object-cover"
-              src="https://lh3.googleusercontent.com/aida-public/AB6AXuDvav2xQ8mM9iOR_wlKs9VmxxUj8a0iLL1lWN2dlFTy1Rve4hs5SRhcImGOf_P_vFnn3rGJiOOm6AIIyjuQVmazxUitadXv0VR2yHszo8rTVTN4_uHKVNxbfEeCoRrpIVizFZcJhEcN9RAeKn-bttujzOpkk5VpJr2zOL-kLxMuStj3rI6jnBInBd3qqIDjZhujgJhVv0QUPEPThsUrGGzHNBkODRtTtZtTl2kUu15WD98rWQGQk-1VeLezL2WF6C-pZJqvmNp3yGk"
+              src="/images/owners.jpg"
             />
           </div>
           <div className="space-y-6">

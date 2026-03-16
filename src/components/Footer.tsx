@@ -6,9 +6,12 @@ export default function Footer() {
       <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
         <div>
           <div className="flex items-center gap-2 mb-6 text-white">
-            <span className="material-symbols-outlined text-primary text-2xl">
-              park
-            </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/logo.jpg"
+              alt="Shupe Construction & Landscaping"
+              className="h-8 w-auto"
+            />
             <h3 className="font-display text-lg font-bold">
               Shupe Construction &amp; Landscaping
             </h3>

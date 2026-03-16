@@ -35,32 +35,32 @@ const services = [
 
 const projects = [
   {
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuCQ__F3OXiayg848oTeXigvNoVvK6V2anQHu6Od-YlRrU9mt_d0YZLKo-qx8Zleys_t6hkw9YZsdUYd8kTDlUh1XjTKvqL5GWMDqKtfuxJxtJuP7-TOhzOJ0extQ2DUbMpUmEtWrzBm08qYpgixLdfHCO0sJWh6j9JtIyQeXmMuCTQzrJCJxN4vx12JIN81yltGgIecZNYx1jHr8V32wTLmJOMkSD4RGhzsL1MARn00CMO-h1ihqGHvHbZ8J8ZLiWPYLfp8LW4wLbU",
+    img: "/images/patio.jpg",
     title: "Custom Patio",
     aspect: "aspect-[4/3]",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuCfXoKk-Tq7s8MGQvVwilRQ-7RMh1aUu4Dwiv2bkBcjy3aIPlsHcF3HaBbA8PK41o5g06wTyo04xuEZF_uc6IaE5F3aKnci6dGhOHw9SQA9tIAHNS7nsuU45eUTi7otbhVTBU57FAnxsLHxg-TziionY2GwbAaBSmRAO0I7NbPnwfV8OidCBYqclgGw6-U6mFMW6AmZ8mg3W4KHdJcSGwuceQPmagYlvRRVHB6-PP555luiJXYwa3NRrFXqmO9zXT71jh3bA9BsnWQ",
+    img: "/images/retaining-wall.jpg",
     title: "Retaining Wall",
     aspect: "aspect-[4/5]",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBmtDWypJJJbuw6QG9UrtIX7KFw4VnxR755607tzdfSMVPLhG8gsLZPkpexdg02TLxh9-HTzxaSylhBoo5qu6y0zY3MwiYJ03D0-K5VgPPgSo6gLJIfAMwLG9MOkwTuG7cwABHEa8efxaHeg3iI_qXbAZh894DLR9gI2RtPv5ybEWaJgMNl4KCxPqL67FwGVCNCgdWkPjI5BpmPvvk0fxDz36BCO26Ydpp7dIvz3q2GxrgIwDoYFBTPcV9FP_tKmDSslRidAEdMOQc",
+    img: "/images/landscape-design.jpg",
     title: "Landscape Design",
     aspect: "aspect-[4/3]",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuA2r47xKMZSkTxVOVSuKz4b1hf4Am3bYuzur7Y8V_Hv2SGtD5YjFVoO46hSRw1fTa_Ixs3-BU4pZzBu9B61j_pdRh0T8NVjtcrNg33inhLDDPjl3DADmMGTnoZ3XogpJGB5zcuQaOOvZK0GtzltIFmkZFlBngxpSSGWoslSj89oNJ2tYiRcb2-otJbaR1E3vHQfhIsZb_FsMc1JaxWHy93S_gfDVazXpku0UZrswBDIzJdlP0qSTjo-zYR_-zRGfhRjJvw4OzKHmvA",
+    img: "/images/cedar-fencing.jpg",
     title: "Cedar Fencing",
     aspect: "aspect-[4/5]",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuAZCEdkUAnOlbWybN1KBGjKsnsISjpuVbDm2rOigvGCOCixZiPhsPZT1LXJIxPtRqW5p5tP99iEWuvBKbl8Oa2CFhyJ9yCad3Ecm_7SbCJW5gdzJH7nltg-PNfVECWhKDB92QvXj45JALqcLkpzbCuNx1xcIxMYakKrYcAwLMoGXF9vWvsh3nxKaTgq_yT57dnYLDj6cWKxB8nyJC4uCs-etyU35m-usG9dNzEE3HOYhrWf1pVF89dz4BlK1mECGtEjw_sKH1O2MKQ",
+    img: "/images/composite-deck.jpg",
     title: "Composite Deck",
     aspect: "aspect-[4/3]",
   },
   {
-    img: "https://lh3.googleusercontent.com/aida-public/AB6AXuBob52i5etHRppuVJXyQHUq8anDnXLbmlvShqSM2gWak-22-ZzguGPx1eQAILJdHxCr7Vt28D6QrI9Z-nG_qf8LVIbciz1vtTbhxClA3rj9nL_iwTHfSuquTShPt3mDcd_PU-PTkvqOBGqrey5J5TiMQn3ukpOrTSnRUMzgIDQz43k7wQ5Jdk4yf5_YtgKe0t8o1ne3RgzO-T2fNLIV6gbTxQNO7-BwToBT8mffA7Ibznn9T7pFgSQ4C8tu92Py3H229E4gems9CrY",
+    img: "/images/garden-oasis.jpg",
     title: "Garden Oasis",
     aspect: "aspect-[4/3]",
   },
@@ -114,7 +114,7 @@ export default function HomePage() {
         <div
           className="absolute inset-4 rounded-2xl overflow-hidden bg-cover bg-center"
           style={{
-            backgroundImage: `linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url("https://lh3.googleusercontent.com/aida-public/AB6AXuC_tgncKysDMIj-XraIKjcx3byC7r2Uki-Qnc1pGxdnoLARW1_YIjH2oo5LeHqKzM9QOzt9rTkN6dvfPh2TJk8i247Osgdv8qvegqWntrvTXvttTmyWdkDIJL8w5ECCCUcU6NP0v5pwtQAN3Ap_2vc1JvdVtIl4i4E_3WdqieSD59V-KgjieYZhgz6qstxw28mMx0LotVr9kV57O7JZKOjV0s7dBoG2XHpipowqXRO252-hlxxWAF_aMPcra6d6naNcjpetRHH7G4k")`,
+            backgroundImage: `linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)), url("/images/hero.jpg")`,
           }}
         />
         <div className="relative z-10 max-w-4xl mx-auto text-center flex flex-col items-center gap-6">
@@ -320,7 +320,7 @@ export default function HomePage() {
           <div
             className="rounded-2xl overflow-hidden aspect-square lg:aspect-[4/3] bg-cover bg-center shadow-xl"
             style={{
-              backgroundImage: `url("https://lh3.googleusercontent.com/aida-public/AB6AXuAfAw8cN9yvPTb4znNFztpD4FpHt03pfm7NwyJIN3MY_LXdwh-W2Ut1WSnSb4PyRFenuS4ZIvVn-k0nOnWKpREX0TlntHYnosf4EKuEv2BoOJpIur6xNW_C_W4SYOoYNitK5BT_lq9FqweI5KInqogUj1Nm5UAP3YlbrCpgpMTCy5eLTgH7OE-ywQc99oLG_QbbZG8Gq4vnqw5dRGUJcuDPm5765UeK8K2shH4d9AJxEmQ4dPhTjP3qGdRwRTEYyoZr88qDylao6O0")`,
+              backgroundImage: `url("/images/owners.jpg")`,
             }}
           />
           <div>
